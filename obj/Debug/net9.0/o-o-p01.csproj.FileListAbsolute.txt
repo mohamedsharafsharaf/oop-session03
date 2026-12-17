@@ -1,0 +1,16 @@
+C:\Users\Karem Salman\Desktop\Mohamed\task\o-o-p01\o-o-p01\bin\Debug\net9.0\o-o-p01.exe
+C:\Users\Karem Salman\Desktop\Mohamed\task\o-o-p01\o-o-p01\bin\Debug\net9.0\o-o-p01.deps.json
+C:\Users\Karem Salman\Desktop\Mohamed\task\o-o-p01\o-o-p01\bin\Debug\net9.0\o-o-p01.runtimeconfig.json
+C:\Users\Karem Salman\Desktop\Mohamed\task\o-o-p01\o-o-p01\bin\Debug\net9.0\o-o-p01.runtimeconfig.dev.json
+C:\Users\Karem Salman\Desktop\Mohamed\task\o-o-p01\o-o-p01\bin\Debug\net9.0\o-o-p01.dll
+C:\Users\Karem Salman\Desktop\Mohamed\task\o-o-p01\o-o-p01\bin\Debug\net9.0\o-o-p01.pdb
+C:\Users\Karem Salman\Desktop\Mohamed\task\o-o-p01\o-o-p01\obj\Debug\net9.0\o-o-p01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karem Salman\Desktop\Mohamed\task\o-o-p01\o-o-p01\obj\Debug\net9.0\o-o-p01.AssemblyInfoInputs.cache
+C:\Users\Karem Salman\Desktop\Mohamed\task\o-o-p01\o-o-p01\obj\Debug\net9.0\o-o-p01.AssemblyInfo.cs
+C:\Users\Karem Salman\Desktop\Mohamed\task\o-o-p01\o-o-p01\obj\Debug\net9.0\o-o-p01.csproj.CoreCompileInputs.cache
+C:\Users\Karem Salman\Desktop\Mohamed\task\o-o-p01\o-o-p01\obj\Debug\net9.0\o-o-p01.dll
+C:\Users\Karem Salman\Desktop\Mohamed\task\o-o-p01\o-o-p01\obj\Debug\net9.0\refint\o-o-p01.dll
+C:\Users\Karem Salman\Desktop\Mohamed\task\o-o-p01\o-o-p01\obj\Debug\net9.0\o-o-p01.pdb
+C:\Users\Karem Salman\Desktop\Mohamed\task\o-o-p01\o-o-p01\obj\Debug\net9.0\o-o-p01.genruntimeconfig.cache
+C:\Users\Karem Salman\Desktop\Mohamed\task\o-o-p01\o-o-p01\obj\Debug\net9.0\ref\o-o-p01.dll
+C:\Users\Karem Salman\Desktop\Mohamed\task\o-o-p01\o-o-p01\obj\Debug\net9.0\o-o-p01.csproj.Up2Date
